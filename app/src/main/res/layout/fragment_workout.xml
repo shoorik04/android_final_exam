@@ -1,0 +1,39 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Back Button -->
+    <TextView
+        android:id="@+id/tvBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Back"
+        android:textSize="18sp"
+        android:textColor="#1A43A6"
+        android:paddingBottom="4dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:textStyle="bold"
+        android:background="?attr/selectableItemBackgroundBorderless"/>
+
+    <!-- (underline) -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="2dp"
+        android:background="#0A2AEB"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:text="Workouts"
+        android:textSize="24sp"
+        android:padding="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/workoutRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>
